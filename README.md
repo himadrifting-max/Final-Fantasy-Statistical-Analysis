@@ -17,3 +17,20 @@ What makes it even more special is that my first proper project is about somethi
 I recently finished Final Fantasy VII Remake Intergrade, and the series has already hooked me with its incredible music, storytelling, and the characters. I can't wait to explore more of these games and maybe even expand this project in the future. I know 1 things for sure I will be creating more projects where I mix my studies and games in the future ⚔️✨
 
 Thanks for stopping by! 🌱
+
+📊 Now the technical side of the project 
+   
+   🎯 Objectives
+   The main goal of this project is to find out some statistical characteristics of the 16 mainline Final Fantasy games such as the mean, median, mode of the time needed to complete the game.
+
+Through this project, I aim to:
+
+Apply statistical concepts learned during my undergraduate coursework to a real-world dataset.
+
+Explore the distribution of game completion times across the series.
+
+Compare the playtime characteristics of single-player games and MMORPGs.
+
+Investigate possible relationships between variables such as release year, completion time, critic scores and sales.
+
+Practise data analysis and visualisation using Python and its scientific libraries.
